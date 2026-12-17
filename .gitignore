@@ -1,0 +1,8 @@
+.venv/
+_downloads/
+__pycache__/
+scorer_results/
+*.webloc
+.DS_Store
+december-chart-inputs.csv
+validation (1).csv
